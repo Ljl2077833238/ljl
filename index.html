@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>学习笔记整理助手</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📝 学习笔记整理助手</h1>
+            <p class="description">将您的学习笔记输入下方文本框，助手将帮您整理成清晰、有条理的内容</p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <div class="form-group">
+                    <label for="apiKey">API Key</label>
+                    <input type="password" id="apiKey" placeholder="请输入阿里云百炼 API Key">
+                    <p class="tip">获取 API Key: <a href="https://www.dashscope.aliyun.com/" target="_blank">阿里云百炼控制台</a></p>
+                </div>
+
+                <div class="form-group">
+                    <label for="noteInput">学习笔记内容</label>
+                    <textarea id="noteInput" placeholder="请输入您的学习笔记内容...&#10;&#10;例如：&#10;今天学习了 JavaScript 的基本语法，包括变量声明、数据类型、函数定义等。变量可以用 var、let、const 声明，let 和 const 是 ES6 引入的，const 声明的变量不能重新赋值。数据类型有字符串、数字、布尔值、数组、对象等。函数可以用 function 关键字定义，也可以用箭头函数。"></textarea>
+                </div>
+
+                <div class="button-group">
+                    <button id="submitBtn" class="btn btn-primary">开始整理</button>
+                    <button id="clearBtn" class="btn btn-secondary">清空</button>
+                </div>
+            </div>
+
+            <div class="output-section">
+                <div class="output-header">
+                    <h2>整理结果</h2>
+                    <div class="loading" id="loading">
+                        <div class="spinner"></div>
+                        <span>正在整理中...</span>
+                    </div>
+                </div>
+                <div id="errorMessage" class="error-message"></div>
+                <div id="outputContent" class="output-content"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p>💡 提示：整理完成后，可以继续输入"更简短"、"改成表格"等建议进行修改</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
